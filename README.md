@@ -4,14 +4,14 @@
 
 | Invite code | Remaining uses (Dec 29) |
 |---|---:|
-| **PJT3FN** | **0** |
 | FK87PS | 27 |
-| R1NKTG | 27 |
+| R1NKTG | 24 |
 | 2E2AEX | 27 |
-| 8J2ZDP | 28 |
-| N6UXO3 | 28 |
-| BCL9A9 | 30 |
+| N6UXO3 | 26 |
+| 8J2ZDP | 25 |
 | BGRHD5 | 25 |
+| BCL9A9 | 26 |
+| **PJT3FN** | **0 - used up** |
 
 Join at https://muse.ai/join — save a code before signing up, then redeem it manually within 48 hours of creating your account. Opening the join link alone does not apply the code.
 
