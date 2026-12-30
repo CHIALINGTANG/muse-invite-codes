@@ -1,16 +1,16 @@
 # Muse Invite Codes — Free / 免費邀請碼
 
-## ⭐ Update Dec 29: **PJT3FN** is fully used up (0 remaining) — please do not try it. **BGRHD5** has 25 remaining.
+## ⭐ Update Dec 30: **PJT3FN** is fully used up (0 remaining) — please do not try it. **FK87PS** has 27 remaining.
 
-| Invite code | Remaining uses (Dec 29) |
+| Invite code | Remaining uses (Dec 30) |
 |---|---:|
 | FK87PS | 27 |
-| R1NKTG | 24 |
+| R1NKTG | 23 |
 | 2E2AEX | 27 |
-| N6UXO3 | 26 |
+| N6UXO3 | 25 |
 | 8J2ZDP | 25 |
-| BGRHD5 | 25 |
-| BCL9A9 | 26 |
+| BGRHD5 | 24 |
+| BCL9A9 | 25 |
 | **PJT3FN** | **0 - used up** |
 
 Join at https://muse.ai/join — save a code before signing up, then redeem it manually within 48 hours of creating your account. Opening the join link alone does not apply the code.
