@@ -1,15 +1,15 @@
 # Muse Invite Codes — Free / 免費邀請碼
 
-## ⭐ Update Dec 30: **PJT3FN** is fully used up (0 remaining) — please do not try it. **FK87PS** has 27 remaining.
+## ⭐ Update Dec 31 (2026-12-31): **PJT3FN** is fully used up (0 remaining) — please do not try it. **FK87PS** has 22 remaining.
 
-| Invite code | Remaining uses (Dec 30) |
+| Invite code | Remaining uses (2026-12-31) |
 |---|---:|
-| FK87PS | 27 |
-| R1NKTG | 23 |
-| 2E2AEX | 27 |
-| N6UXO3 | 25 |
+| FK87PS | 22 |
+| R1NKTG | 22 |
+| 2E2AEX | 26 |
+| N6UXO3 | 24 |
 | 8J2ZDP | 25 |
-| BGRHD5 | 24 |
+| BGRHD5 | 23 |
 | BCL9A9 | 25 |
 | **PJT3FN** | **0 - used up** |
 
