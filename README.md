@@ -10,13 +10,15 @@
 | R1NKTG | 20 |
 | 2E2AEX | 26 |
 | N6UXO3 | 24 |
-| 8J2ZDP | 25 |
+| 8J2ZDP | 24 |
 | BGRHD5 | 22 |
-| BCL9A9 | 24 |
+| BCL9A9 | 23 |
 | **PJT3FN** | **0 - used up** |
 | **E6GZWE** | **0 - used up** |
 | **3UP366** | **0 - used up** |
 | **PQ79C4** | **0 - used up** |
+
+
 
 
 Join at https://muse.ai/join — save a code before signing up, then redeem it manually within 48 hours of creating your account. Opening the join link alone does not apply the code.
@@ -42,3 +44,4 @@ These are my own Muse referral/invite codes, shared for free. When you redeem on
 
 
 **Never pay anyone for an invite code, and never share your password or verification codes.** If a code worked for you, please leave a comment in Issues so others know.
+Counts confirmed 2027-01-01 20:39 Taipei. This update was made by an AI agent on behalf of the owner.
